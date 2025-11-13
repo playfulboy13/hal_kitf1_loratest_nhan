@@ -1,0 +1,1 @@
+hal_f1kit_loratest\startup_stm32f103xb.o: startup_stm32f103xb.s
